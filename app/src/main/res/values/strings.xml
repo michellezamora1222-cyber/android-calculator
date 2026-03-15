@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="calculator_icon_description">calculator icon</string>
+    <string name="start_calculator">Iniciar Calculadora</string>
+</resources>
